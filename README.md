@@ -1,1 +1,1 @@
-![Project Screenshot](./images/localstorage.png)
+![Project Screenshot](./images/localstoage.png)
